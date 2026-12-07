@@ -1,9 +1,12 @@
-I'm Taha Fallahi, Frontend Developer interested in creating polished user experiences. 
+# Taha Fallahi
+Frontend Developer interested in creating polished user experiences. 
 
-## Tech I use
+## Skills
 
 **Languages:** JavaScript, Python
+
 **Frameworks & Libraries:** Next.js, React, ReactQuery, Tailwind, Shadcn
+
 **Tools:** Git, Figma
 
 ## Featured projects
