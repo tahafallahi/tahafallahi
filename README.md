@@ -1,5 +1,5 @@
 # Taha Fallahi
-Frontend Developer interested in creating polished user experiences. I've used Next.js and React to create responsive and easy to use websites. My interest in growing my knowledge and learning keeps pushing me to deeply understand the tools and technologies I use.
+Frontend Developer interested in creating polished user experiences. I've used Next.js and React to create responsive and easy to use websites. My interest in expanding my knowledge and learning keeps pushing me to deeply understand the tools and technologies I use.
 
 ## Skills
 
