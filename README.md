@@ -3,11 +3,9 @@ Frontend Developer interested in creating polished user experiences.
 
 ## Skills
 
-**Languages:** JavaScript, Python
-
-**Frameworks & Libraries:** Next.js, React, ReactQuery, Tailwind, Shadcn
-
-**Tools:** Git, Figma
+- **Languages:** JavaScript, Python
+- **Frameworks & Libraries:** Next.js, React, ReactQuery, Tailwind, Shadcn
+- **Tools:** Git, Figma
 
 ## Featured projects
 
